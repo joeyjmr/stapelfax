@@ -1,0 +1,56 @@
+name: Fehler melden
+description: Etwas in Stapelfax klappt nicht. (Bug report, English is fine.)
+title: "Fehler: "
+labels: ["Fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Alles, was du hier schreibst oder anhängst, ist öffentlich.** Bitte keine Faxnummern oder andere Rufnummern, keine Sendeberichte, keine gefaxten Dokumente und keine Zugangsdaten der FRITZ!Box. Achte darauf auch bei Bildern vom Fenster und vom Verlauf.
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du gemacht, was hast du erwartet, und was kam stattdessen? Eine Fehlermeldung bitte möglichst wörtlich, aber ohne Rufnummern.
+    validations:
+      required: true
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Worum geht es?
+      options:
+        - Bitte auswählen
+        - Einrichten oder Anmelden an der FRITZ!Box
+        - Senden
+        - Vorschau, Dateien oder Text
+        - Sendebericht oder Ablage
+        - Paperless-ngx
+        - Übergabe aus Stapelscan
+        - Etwas anderes
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version von Stapelfax und macOS
+      description: "Stapelfax: im Menü „Stapelfax“ unter „Über Stapelfax“. macOS: im Apfel-Menü unter „Über diesen Mac“."
+      placeholder: "zum Beispiel: Stapelfax 1.7, macOS 26.2"
+    validations:
+      required: true
+  - type: input
+    id: box
+    attributes:
+      label: Modell der FRITZ!Box und FRITZ!OS
+      description: Beides steht in der Oberfläche der FRITZ!Box auf der Startseite.
+      placeholder: "zum Beispiel: FRITZ!Box 7530, FRITZ!OS 8.26"
+    validations:
+      required: true
+  - type: input
+    id: paperless
+    attributes:
+      label: Version von Paperless-ngx
+      description: Nur, wenn es darum geht.
+  - type: markdown
+    attributes:
+      value: |
+        Lässt sich der Fehler nur mit einem Sendebericht oder einem Dokument erklären? Dann schick es bitte per Mail an apps@rasbach-design.com und nenne darin diesen Eintrag.

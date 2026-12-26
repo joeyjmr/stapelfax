@@ -1,0 +1,43 @@
+name: Meine FRITZ!Box
+description: Sag mir, ob Stapelfax mit deinem Modell läuft. (FRITZ!Box report, English is fine.)
+title: "FRITZ!Box: "
+labels: ["FRITZ!Box"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke! Ich habe nur ein Modell hier. Mit deiner Rückmeldung wächst die Liste.
+
+        **Alles, was du hier schreibst oder anhängst, ist öffentlich.** Bitte keine Faxnummern oder andere Rufnummern, keine Sendeberichte, keine gefaxten Dokumente und keine Zugangsdaten der FRITZ!Box.
+  - type: input
+    id: box
+    attributes:
+      label: Modell der FRITZ!Box und FRITZ!OS
+      description: Beides steht in der Oberfläche der FRITZ!Box auf der Startseite.
+      placeholder: "zum Beispiel: FRITZ!Box 7530, FRITZ!OS 8.26"
+    validations:
+      required: true
+  - type: dropdown
+    id: ergebnis
+    attributes:
+      label: Klappt es?
+      options:
+        - Bitte auswählen
+        - Ja, ein Fax ist angekommen
+        - Einrichten klappt, Senden nicht
+        - Schon das Einrichten klappt nicht
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version von Stapelfax und macOS
+      description: "Stapelfax: im Menü „Stapelfax“ unter „Über Stapelfax“. macOS: im Apfel-Menü unter „Über diesen Mac“."
+      placeholder: "zum Beispiel: Stapelfax 1.7, macOS 26.2"
+    validations:
+      required: true
+  - type: textarea
+    id: mehr
+    attributes:
+      label: Was sollte ich noch wissen?
+      description: "Zum Beispiel eine Fehlermeldung, ohne Rufnummern."

@@ -1,0 +1,16 @@
+name: Etwas wünschen
+description: Dir fehlt etwas in Stapelfax. (Feature request, English is fine.)
+title: "Wunsch: "
+labels: ["Wunsch"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Alles, was du hier schreibst oder anhängst, ist öffentlich.** Bitte keine Faxnummern oder andere Rufnummern, keine Sendeberichte, keine gefaxten Dokumente und keine Zugangsdaten der FRITZ!Box.
+  - type: textarea
+    id: wunsch
+    attributes:
+      label: Was soll Stapelfax können?
+      description: Beschreib am besten, wobei es dir helfen würde.
+    validations:
+      required: true
