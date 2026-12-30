@@ -30,6 +30,8 @@ Ein Fax ist ein normaler Anruf über deinen Anschluss, es gilt also dein Telefon
 
 Die App ist mit einem Apple-Zertifikat signiert und von Apple auf Schadsoftware geprüft (notarisiert).
 
+Stapelfax ist kostenlos. Wenn dir die App gefällt, freue ich mich über einen Stern ⭐ oben auf dieser Seite.
+
 ## Etwas klappt nicht oder fehlt?
 [Schreib es hier](../../issues/new/choose). Dafür brauchst du ein GitHub-Konto. Ohne Konto geht es per Mail an apps@rasbach-design.com. Stapelfax ist ein Hobbyprojekt, feste Termine gibt es nicht.
 
